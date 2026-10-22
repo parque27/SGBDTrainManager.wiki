@@ -5,4 +5,4 @@ L'stack de l'aplicació és el següent:
 - DB: PostgreSQL, PostGIS
 - CI/CD: Docker
 
-<img width="812" height="722" alt="architecture drawio" src="https://github.com/user-attachments/assets/a3902cf8-1297-4d8e-bc95-667399ee1599" />
+[arch.drawio](https://github.com/user-attachments/files/33823588/arch.drawio)
