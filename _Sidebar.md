@@ -4,8 +4,6 @@
 - [Arquitectura](Arquitectura)
 
 **Data**
-- [Data sources](Data-Sources)
-- [Data collection](Data-Collection)
-- [Raw data layout](Raw-Data-Layout)
-- [RENFE vs FGC](RENFE-vs-FGC)
-- [Data quality](Data-Quality)
+- [Data](Data)
+- [Data dictionary](Data-Dictionary)
+- [Getting the database running](Getting-the-database-running)
