@@ -52,7 +52,7 @@ FROM public.positions
 WHERE time = '2026-11-02 08:00:00+00'
   AND geom IS NOT NULL;
 
-
+´´´
 
 [setup_public_schema.sql](https://github.com/user-attachments/files/35056547/setup_public_schema.sql)
 
