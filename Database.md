@@ -7,7 +7,7 @@ Aquest mòdul s'encarrega de transformar les dades en brut obtingudes de l'esque
 Si estàs clonant el repositori i necessites disposar de la base de dades a la teva màquina local per començar a programar el teu codi en Python (FastAPI):
 
 1. **Assegura't de tenir Docker actiu** al teu ordinador.
-2. **Executa l'script de càrrega inicial** del projecte des de la rels del repositori per crear el contenidor `ocemt-pg` amb PostgreSQL + PostGIS (consulta la arrel del repo si necessites canviar el port per conflictes, per exemple a `5433`).
+2. **Executa l'script de càrrega inicial** del projecte des de l'arrel del repositori per crear el contenidor `ocemt-pg` amb PostgreSQL + PostGIS (consulta l'arrel del repo si necessites canviar el port per conflictes, per exemple a `5433`).
 3. **Executa l'script de transformació a l'esquema `public`** que trobaràs en aquesta carpeta (`setup_public_schema.sql`). Aquest script s'encarregarà de:
    - Crear taules definitives amb claus primàries i claus foranes (`routes`, `trips`, `stations`, `shapes`, `positions`, `trip_delays`, `tracks`, `incidents`).
    - Convertir automàticament les coordenades lat/lon i els textos WKT en **geometries reals de PostGIS** (`GEOMETRY(Point, 4326)`, `LINESTRING`, etc.).
