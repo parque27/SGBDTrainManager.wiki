@@ -53,6 +53,4 @@ WHERE time = '2026-11-02 08:00:00+00'
   AND geom IS NOT NULL;
 ```
 
-
-[setup_public_schema.sql](https://github.com/user-attachments/files/35056547/setup_public_schema.sql)
-
+📦 [Descarregar l'script mestre de configuració (setup_public_schema.sql)](https://github.com/parque27/SGBDTrainManager/files/35056547/setup_public_schema.sql)
